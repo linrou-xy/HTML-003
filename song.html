@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>歌曲详情 · 声屿音乐</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body class="inside">
+    <header class="wrap">
+        <a href="index.html" class="brand">
+            <svg width="40" height="36" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round">
+                <path d="M4 14v8m8-14v20m8-24v28m8-21v14m8-11v8"/>
+            </svg>
+            声屿音乐
+        </a>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="discover.html">精选音乐</a>
+            <a href="favorites.html">我的收藏</a>
+        </nav>
+        <a class="pill glass" href="discover.html">探索曲库 ↗</a>
+    </header>
+    <main class="wrap library" id="track-detail">
+        <a href="discover.html">← 返回精选音乐</a>
+        <section class="detail">
+            <img id="portrait" src="image/sunset.svg" alt="歌曲封面">
+            <div>
+                <p class="kicker">ISLAND ORIGINALS</p>
+                <h1 id="name"></h1>
+                <p id="by"></p>
+                <p id="story"></p>
+                <button class="pill" id="hear">▶ 试听单曲</button>
+                <button class="pill glass" id="star">收藏</button>
+            </div>
+        </section>
+        <h2>继续收听</h2>
+        <div class="albums" id="tracks"></div>
+    </main>
+    <div class="player glass" id="player">
+        <div class="now">
+            <a id="art" href="song.html#0"><img class="cover" src="image/sunset.svg" alt="查看歌曲详情"></a>
+            <div>
+                <h2 id="song">落日余温</h2>
+                <p id="artist">Ember Tide</p>
+            </div>
+            <button aria-label="收藏歌曲" id="like" aria-pressed="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none">
+                    <path d="M12 21 3 12C-3 4 7-1 12 6 17-1 27 4 21 12Z"/>
+                </svg>
+            </button>
+        </div>
+        <input id="seek" type="range" min="0" max="60" value="0" aria-label="播放进度">
+        <div class="times"><span>0:00</span><span>1:00</span></div>
+        <div class="controls">
+            <button id="prev" aria-label="上一首">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h3v16H4zm16 0L7 12l13 8z"/></svg>
+            </button>
+            <button id="play" aria-label="播放"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/></svg></button>
+            <button id="next" aria-label="下一首">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17 4h3v16h-3zM4 4l13 8-13 8z"/></svg>
+            </button>
+        </div>
+    </div>
+    <footer class="wrap">© 声屿音乐<a href="index.html">返回首页 ↗</a></footer>
+</body>
+</html>
